@@ -3,9 +3,9 @@ module github.com/jasondostal/handoff
 go 1.26.0
 
 require (
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 	golang.org/x/term v0.48.0
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
